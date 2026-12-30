@@ -1,362 +1,544 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Trade Software Picks — Contractor Software Cost Calculator &amp; Comparisons (2026)</title>
-  <meta name="description" content="Compare Jobber, Housecall Pro, GoHighLevel, Workiz, ServiceTitan, AccuLynx, JobNimbus, and FieldPulse with an interactive crew-size pricing calculator." />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trade Software Picks — Contractor Software Pricing Calculator &amp; Comparisons (2026)</title>
+  <meta name="description" content="Compare Jobber, Housecall Pro, GoHighLevel, Workiz, ServiceTitan, AccuLynx, JobNimbus, and FieldPulse side by side with our free seat-cost calculator." />
   <link rel="canonical" href="https://lukeeroll.github.io/trade-software-picks/" />
-  
+  <meta property="og:title" content="Trade Software Picks — Contractor Software Pricing Calculator &amp; Comparisons (2026)" />
+  <meta property="og:description" content="Compare Jobber, Housecall Pro, GoHighLevel, Workiz, ServiceTitan, AccuLynx, JobNimbus, and FieldPulse side by side with our free seat-cost calculator." />
+  <meta property="og:type" content="website" />
   <style>
-    :root {
-      --bg: #f8fafc;
-      --ink: #0f172a;
-      --muted: #475569;
-      --line: #e2e8f0;
-      --brand: #0284c7;
-      --brand-dark: #0369a1;
-      --navy: #0f172a;
-      --amber: #f59e0b;
-      --green: #059669;
-      --white: #ffffff;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.6;
-    }
-    a { color: var(--brand-dark); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-    header {
-      background: #fff;
-      border-bottom: 1px solid var(--line);
-      position: sticky;
-      top: 0;
-      z-index: 30;
-    }
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      min-height: 64px;
-      flex-wrap: wrap;
-    }
-    .logo { font-weight: 900; font-size: 18px; color: var(--navy); letter-spacing: -0.02em; }
-    .logo span { color: var(--brand); }
-    .nav-links { display: flex; gap: 18px; font-size: 14px; font-weight: 600; flex-wrap: wrap; }
-    .nav-links a { color: var(--muted); }
-    .nav-links a:hover { color: var(--ink); text-decoration: none; }
-    .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
-      color: #fff;
-      padding: 48px 0 54px;
-    }
-    .eyebrow {
-      display: inline-block;
-      background: rgba(245,158,11,0.18);
-      color: #fde68a;
-      border: 1px solid rgba(245,158,11,0.35);
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 14px;
-    }
-    .hero h1 { font-size: clamp(28px, 4.2vw, 42px); line-height: 1.12; letter-spacing: -0.025em; margin-bottom: 12px; }
-    .hero p { color: #cbd5e1; font-size: 17px; max-width: 720px; }
-    main { padding: 36px 0 64px; }
-    .card {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 24px;
-      margin-bottom: 20px;
-      box-shadow: 0 4px 18px rgba(15,23,42,0.03);
-    }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--amber);
-      color: #0f172a;
-      font-weight: 800;
-      font-size: 14px;
-      padding: 10px 18px;
-      border-radius: 9px;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
-    }
-    .btn:hover { background: #fbbf24; text-decoration: none; }
-    .btn-blue { background: var(--brand); color: #fff; }
-    .btn-blue:hover { background: var(--brand-dark); }
-    .btn-outline { background: #fff; color: var(--ink); border: 1.5px solid #cbd5e1; }
-    .btn-outline:hover { background: #f1f5f9; }
-    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14.5px; }
-    th, td { border-bottom: 1px solid var(--line); padding: 11px 12px; text-align: left; vertical-align: top; }
-    th { background: #f1f5f9; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; color: #334155; }
-    .yes { color: var(--green); font-weight: 800; }
-    .no { color: #94a3b8; font-weight: 700; }
-    .pill {
-      display: inline-block;
-      background: #e0f2fe;
-      color: #0369a1;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 2px 9px;
-      border-radius: 999px;
-      margin-right: 6px;
-    }
-    .pill-amber { background: #fef3c7; color: #92400e; }
-    .calc-controls {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 14px;
-      margin-bottom: 18px;
-    }
-    label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--muted); margin-bottom: 5px; }
-    select, input[type="range"] { width: 100%; }
-    select { padding: 9px 11px; border: 1.5px solid #cbd5e1; border-radius: 8px; font-size: 14.5px; background: #fff; }
-    .result-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding: 14px 16px;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      margin-bottom: 10px;
-      background: #f8fafc;
-    }
-    .result-row.top { border-color: #0284c7; background: #f0f9ff; }
-    .price-big { font-size: 22px; font-weight: 900; color: var(--ink); }
-    .muted { color: var(--muted); font-size: 13.5px; }
-    .breadcrumbs { font-size: 13px; color: #94a3b8; margin-bottom: 10px; }
-    .breadcrumbs a { color: #cbd5e1; }
-    .faq-item { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; background: #fff; }
-    .faq-item summary { font-weight: 700; cursor: pointer; }
-    .faq-item p { margin-top: 8px; color: var(--muted); font-size: 14.5px; }
-    .sponsor-box {
-      background: #fffbeb;
-      border: 1.5px dashed #f59e0b;
-      border-radius: 14px;
-      padding: 20px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-top: 26px;
-    }
-    footer {
-      background: #0f172a;
-      color: #94a3b8;
-      padding: 30px 0;
-      font-size: 13px;
-    }
-    footer a { color: #cbd5e1; }
-    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .tag-link {
-      background: #f1f5f9;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 7px 12px;
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--ink);
-    }
-    .tag-link:hover { border-color: var(--brand); text-decoration: none; }
-    .disclaimer { font-size: 12px; color: #64748b; margin-top: 14px; }
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --accent: #f59e0b;
+    --soft: #ecfdf5;
+    --radius: 14px;
+    --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  a { color: var(--primary); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  header.nav {
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand:hover { text-decoration: none; }
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #0f766e, #0284c7);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: 900;
+  }
+  .nav-links { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.92rem; font-weight: 600; }
+  .nav-links a { color: var(--muted); }
+  .nav-links a:hover { color: var(--primary); text-decoration: none; }
+  .hero {
+    background: radial-gradient(circle at top right, #d1fae5 0%, #f0f9ff 40%, #f6f8fb 100%);
+    padding: 52px 0 36px;
+    border-bottom: 1px solid var(--border);
+  }
+  .eyebrow {
+    display: inline-block;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: var(--primary-dark);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+    line-height: 1.15;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+  }
+  .lead { font-size: 1.08rem; color: var(--muted); max-width: 720px; margin: 0 0 22px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+  }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+  .controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+  label.ctrl-label { display: block; font-size: 0.82rem; font-weight: 700; color: var(--muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.03em; }
+  select, input[type="range"] { width: 100%; }
+  select {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    font-size: 0.96rem;
+    color: var(--ink);
+  }
+  .crew-val { font-weight: 800; color: var(--primary-dark); font-size: 1.05rem; }
+  .pick-card {
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .pick-card.top { border-color: var(--primary); background: #f0fdfa; }
+  .badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: #e2e8f0;
+    color: #1e293b;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .badge.green { background: #dcfce7; color: #166534; }
+  .badge.amber { background: #fef3c7; color: #92400e; }
+  .price-big { font-size: 1.85rem; font-weight: 800; color: var(--ink); line-height: 1.1; margin: 8px 0 4px; }
+  .price-sub { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
+  .btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.1s ease, background 0.15s ease;
+  }
+  .btn:hover { text-decoration: none; transform: translateY(-1px); }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: var(--primary-dark); }
+  .btn-outline { background: #fff; color: var(--ink); border: 1px solid #cbd5e1; }
+  .btn-outline:hover { background: #f8fafc; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.94rem; }
+  th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: #f8fafc; font-weight: 700; color: #334155; font-size: 0.84rem; text-transform: uppercase; letter-spacing: 0.03em; }
+  .table-wrap { overflow-x: auto; }
+  section.block { padding: 38px 0; }
+  h2 { font-size: 1.45rem; margin: 0 0 12px; letter-spacing: -0.015em; }
+  h3 { font-size: 1.08rem; margin: 0 0 6px; }
+  .hub-link {
+    display: block;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    color: var(--ink);
+    font-weight: 600;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .hub-link:hover { border-color: var(--primary); box-shadow: 0 6px 18px rgba(15,118,110,0.08); text-decoration: none; }
+  .hub-link small { display: block; color: var(--muted); font-weight: 400; margin-top: 4px; font-size: 0.84rem; }
+  .verdict-box {
+    background: #f0fdfa;
+    border-left: 4px solid var(--primary);
+    padding: 16px 18px;
+    border-radius: 0 12px 12px 0;
+    margin: 18px 0;
+  }
+  .sponsor-bar {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius);
+    padding: 24px 26px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin: 26px 0;
+  }
+  .sponsor-bar p { margin: 4px 0 0; color: #cbd5e1; font-size: 0.94rem; }
+  .breadcrumbs { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
+  .faq-item { border-bottom: 1px solid var(--border); padding: 14px 0; }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-q { font-weight: 700; margin-bottom: 4px; }
+  ul.clean { padding-left: 18px; margin: 8px 0; }
+  ul.clean li { margin-bottom: 6px; }
+  footer.site-footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0 42px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    margin-top: 24px;
+  }
+  .disclosure { background: #f8fafc; border: 1px solid var(--border); padding: 10px 14px; border-radius: 10px; font-size: 0.82rem; color: var(--muted); margin-top: 12px; }
+  @media (max-width: 640px) {
+    .hero { padding: 34px 0 26px; }
+    .card { padding: 18px; }
+  }
   </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Trade Software Picks","url":"https://lukeeroll.github.io/trade-software-picks/","description":"Independent pricing calculator and comparisons for contractor & field service software."}</script>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a href="./" class="logo">Trade<span>Software</span>Picks</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">TS</span>
+        <span>Trade Software Picks</span>
+      </a>
       <nav class="nav-links">
         <a href="./#calculator">Cost Calculator</a>
-        <a href="./#comparisons">Comparisons</a>
-        <a href="./#alternatives">Alternatives</a>
-        <a href="./#guides">By Trade</a>
+        <a href="./#comparisons">Comparisons (15)</a>
+        <a href="./#alternatives">Alternatives (8)</a>
+        <a href="./#guides">By Trade (8)</a>
+        <a href="mailto:lukejump12@gmail.com?subject=Sponsor%20Slot%20Inquiry%20-%20Trade%20Software%20Picks">Sponsor ($99/mo)</a>
       </nav>
     </div>
   </header>
   
   <section class="hero">
-    <div class="container">
-      <div class="eyebrow">Updated for 2026 • Zero Fluff</div>
-      <h1>Contractor Software Matcher &amp; Monthly Cost Calculator</h1>
-      <p>Stop guessing between Jobber, Housecall Pro, GoHighLevel, Workiz, ServiceTitan, and AccuLynx. Estimate real monthly spend for your crew size in 5 seconds.</p>
+    <div class="wrap">
+      <span class="eyebrow">Updated 2026 • 8 Top Contractor Platforms Benchmarked</span>
+      <h1>Stop Overpaying for Field Service Software</h1>
+      <p class="lead">Use our free seat-cost calculator and unbiased side-by-side comparisons for Roofing, HVAC, Plumbing, Handyman, Detailing, Grooming, and Lawn Care crews.</p>
     </div>
   </section>
 
-  <main class="container">
-    <section class="card" id="calculator">
-      <h2 style="font-size:22px; margin-bottom:6px;">Interactive Seat-Cost Calculator</h2>
-      <p class="muted" style="margin-bottom:16px;">Pick your trade, crew size, and top priority to rank the best-value contractor software.</p>
-      <div class="calc-controls">
-        <div>
-          <label for="calcTrade">Your Trade</label>
-          <select id="calcTrade">
-            <option value="roofing">Roofing / Exterior</option>
-            <option value="hvac">HVAC / AC &amp; Heating</option>
-            <option value="plumbing">Plumbing</option>
-            <option value="handyman">Solo Handyman</option>
-            <option value="detailing">Mobile Auto Detailing</option>
-            <option value="grooming">Mobile Dog Grooming</option>
-            <option value="lawn">Lawn Care &amp; Landscaping</option>
-            <option value="pressure">Pressure Washing</option>
-          </select>
+  <section class="block" id="calculator" style="padding-top:26px;">
+    <div class="wrap">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+          <h2 style="margin:0;">Contractor Software Matcher &amp; Seat-Cost Calculator</h2>
+          <span class="badge green">Live Estimate</span>
         </div>
-        <div>
-          <label for="calcPriority">Top Priority</label>
-          <select id="calcPriority">
-            <option value="value">Best Overall Value</option>
-            <option value="leads">Lead-Gen, SMS &amp; Reviews</option>
-            <option value="claims">Insurance Claims &amp; Roofing</option>
-            <option value="scale">Large Team Dispatch (10+)</option>
-          </select>
+        <div class="controls">
+          <div>
+            <label class="ctrl-label" for="tradeSel">Your Trade / Niche</label>
+            <select id="tradeSel">
+              <option value="roofing">Roofing &amp; Exterior</option>
+              <option value="hvac" selected>HVAC &amp; Heating</option>
+              <option value="plumbing">Plumbing</option>
+              <option value="handyman">Solo Handyman / Repairs</option>
+              <option value="detailing">Mobile Auto Detailing</option>
+              <option value="grooming">Mobile Dog Grooming</option>
+              <option value="lawn">Lawn Care &amp; Landscaping</option>
+              <option value="pressure_washing">Pressure Washing</option>
+            </select>
+          </div>
+          <div>
+            <label class="ctrl-label" for="crewRange">Crew Size: <span class="crew-val" id="crewVal">5</span> Techs / Users</label>
+            <input type="range" id="crewRange" min="1" max="25" value="5" />
+            <div style="display:flex;justify-content:space-between;font-size:0.75rem;color:#64748b;">
+              <span>1 (Solo)</span><span>5</span><span>10</span><span>15</span><span>25</span>
+            </div>
+          </div>
+          <div>
+            <label class="ctrl-label" for="prioritySel">Top Priority</label>
+            <select id="prioritySel">
+              <option value="balanced" selected>Best Overall Balance</option>
+              <option value="lowest_cost">Lowest Monthly Cost</option>
+              <option value="all_in_one">All-in-One CRM &amp; Marketing</option>
+              <option value="roofing_claims">Roofing &amp; Insurance Claims</option>
+              <option value="enterprise">Enterprise Dispatch &amp; BI</option>
+            </select>
+          </div>
         </div>
-        <div>
-          <label for="calcCrew">Crew / User Seats: <strong id="crewVal">5</strong></label>
-          <input id="calcCrew" type="range" min="1" max="20" value="5" />
+
+        <h3 style="margin-bottom:10px;">Top 2 Best-Value Picks for Your Crew</h3>
+        <div class="grid-2" id="topPicks"></div>
+
+        <div class="table-wrap" style="margin-top:22px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Software</th>
+                <th>Est. Monthly Total</th>
+                <th>Annualized Cost</th>
+                <th>Best Fit</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="allToolsRows"></tbody>
+          </table>
         </div>
       </div>
-      <div id="calcResults"></div>
-      <p class="disclaimer">Disclosure: Some outbound links may earn us a referral commission at no extra cost to you. Estimates represent typical monthly tiers as of 2026.</p>
-    </section>
-
-    <section class="card" id="comparisons">
-      <h2 style="font-size:22px; margin-bottom:6px;">Head-to-Head Comparisons (15)</h2>
-      <p class="muted">Side-by-side pricing tables, strengths, and honest verdicts.</p>
-      <div class="tag-list">
-        <a class="tag-link" href="./compare/jobber-vs-housecall-pro/">Jobber vs Housecall Pro</a>
-        <a class="tag-link" href="./compare/servicetitan-vs-housecall-pro/">ServiceTitan vs Housecall Pro</a>
-        <a class="tag-link" href="./compare/servicetitan-vs-jobber/">ServiceTitan vs Jobber</a>
-        <a class="tag-link" href="./compare/acculynx-vs-jobnimbus/">AccuLynx vs JobNimbus</a>
-        <a class="tag-link" href="./compare/jobber-vs-workiz/">Jobber vs Workiz</a>
-        <a class="tag-link" href="./compare/housecall-pro-vs-workiz/">Housecall Pro vs Workiz</a>
-        <a class="tag-link" href="./compare/gohighlevel-vs-jobber/">GoHighLevel vs Jobber</a>
-        <a class="tag-link" href="./compare/jobnimbus-vs-jobber/">JobNimbus vs Jobber</a>
-        <a class="tag-link" href="./compare/fieldpulse-vs-housecall-pro/">FieldPulse vs Housecall Pro</a>
-        <a class="tag-link" href="./compare/fieldpulse-vs-jobber/">FieldPulse vs Jobber</a>
-        <a class="tag-link" href="./compare/servicetitan-vs-fieldpulse/">ServiceTitan vs FieldPulse</a>
-        <a class="tag-link" href="./compare/acculynx-vs-gohighlevel/">AccuLynx vs GoHighLevel</a>
-        <a class="tag-link" href="./compare/workiz-vs-fieldpulse/">Workiz vs FieldPulse</a>
-        <a class="tag-link" href="./compare/housecall-pro-vs-gohighlevel/">Housecall Pro vs GoHighLevel</a>
-        <a class="tag-link" href="./compare/servicetitan-vs-workiz/">ServiceTitan vs Workiz</a>
-      </div>
-    </section>
-
-    <div class="grid-2">
-      <section class="card" id="alternatives">
-        <h2 style="font-size:20px; margin-bottom:6px;">Popular Alternatives</h2>
-        <p class="muted">Looking to cut monthly software bills or switch tools?</p>
-        <div class="tag-list">
-          <a class="tag-link" href="./alternatives/jobber-alternatives/">Jobber Alternatives</a>
-          <a class="tag-link" href="./alternatives/housecall-pro-alternatives/">Housecall Pro Alternatives</a>
-          <a class="tag-link" href="./alternatives/gohighlevel-alternatives/">GoHighLevel Alternatives</a>
-          <a class="tag-link" href="./alternatives/workiz-alternatives/">Workiz Alternatives</a>
-          <a class="tag-link" href="./alternatives/servicetitan-alternatives/">ServiceTitan Alternatives</a>
-          <a class="tag-link" href="./alternatives/acculynx-alternatives/">AccuLynx Alternatives</a>
-          <a class="tag-link" href="./alternatives/jobnimbus-alternatives/">JobNimbus Alternatives</a>
-          <a class="tag-link" href="./alternatives/fieldpulse-alternatives/">FieldPulse Alternatives</a>
-        </div>
-      </section>
-      <section class="card" id="guides">
-        <h2 style="font-size:20px; margin-bottom:6px;">Best Software by Trade</h2>
-        <p class="muted">Shortlisted stacks tailored to specific local service businesses.</p>
-        <div class="tag-list">
-          <a class="tag-link" href="./best-for/roofing-contractors/">Roofing Contractors</a>
-          <a class="tag-link" href="./best-for/hvac-contractors/">HVAC Contractors</a>
-          <a class="tag-link" href="./best-for/plumbing-businesses/">Plumbing Businesses</a>
-          <a class="tag-link" href="./best-for/solo-handymen/">Solo Handymen</a>
-          <a class="tag-link" href="./best-for/mobile-auto-detailing/">Mobile Auto Detailing</a>
-          <a class="tag-link" href="./best-for/mobile-dog-groomers/">Mobile Dog Groomers</a>
-          <a class="tag-link" href="./best-for/lawn-care-landscaping/">Lawn Care &amp; Landscaping</a>
-          <a class="tag-link" href="./best-for/pressure-washing-cleaning/">Pressure Washing</a>
-        </div>
-      </section>
     </div>
+  </section>
 
-    <div class="sponsor-box">
-      <div>
-        <strong style="font-size:17px;">Build a Contractor SaaS or Field Service Tool?</strong>
-        <p class="muted">Pin your software in our calculator and comparison tables for a flat <strong>$99/month</strong>.</p>
-      </div>
-      <a class="btn" href="mailto:lukejump12@gmail.com?subject=Sponsor%20Slot%20(%2499%2Fmo)%20-%20Trade%20Software%20Picks">Claim Sponsor Slot →</a>
+  <section class="block" id="comparisons">
+    <div class="wrap">
+      <h2>Head-to-Head Comparisons (15)</h2>
+      <p style="color:var(--muted);margin-top:0;">Interactive seat-cost sliders, feature tables, and clear "when to buy A vs B" verdicts.</p>
+      <div class="grid-3"><a class="hub-link" href="./compare/jobber-vs-housecall-pro/">
+      Jobber vs Housecall Pro
+      <small>Two of the most popular field service apps for residential contractors under 20 techs.</small>
+    </a>
+<a class="hub-link" href="./compare/servicetitan-vs-housecall-pro/">
+      ServiceTitan vs Housecall Pro
+      <small>Enterprise powerhouse vs. agile dispatch tool—see when upgrading actually pays off.</small>
+    </a>
+<a class="hub-link" href="./compare/servicetitan-vs-jobber/">
+      ServiceTitan vs Jobber
+      <small>Comparing a $250+/tech enterprise platform against Jobber’s lightweight SMB workflow.</small>
+    </a>
+<a class="hub-link" href="./compare/acculynx-vs-jobnimbus/">
+      AccuLynx vs JobNimbus
+      <small>The flagship roofing CRM showdown for aerial measurements, insurance claims, and pricing.</small>
+    </a>
+<a class="hub-link" href="./compare/jobber-vs-workiz/">
+      Jobber vs Workiz
+      <small>Fast quoting &amp; simplicity vs. built-in VoIP call tracking and dispatch automation.</small>
+    </a>
+<a class="hub-link" href="./compare/housecall-pro-vs-workiz/">
+      Housecall Pro vs Workiz
+      <small>Compare flat-rate pricebooks against call-tracking and ad-attribution features.</small>
+    </a>
+<a class="hub-link" href="./compare/gohighlevel-vs-jobber/">
+      GoHighLevel vs Jobber
+      <small>Unlimited-seat marketing automation CRM vs. dedicated field service scheduling software.</small>
+    </a>
+<a class="hub-link" href="./compare/jobnimbus-vs-jobber/">
+      JobNimbus vs Jobber
+      <small>Kanban roofing &amp; exterior workflows vs. general-purpose home service management.</small>
+    </a>
+<a class="hub-link" href="./compare/fieldpulse-vs-housecall-pro/">
+      FieldPulse vs Housecall Pro
+      <small>Mid-market project billing &amp; asset tracking vs. residential dispatch &amp; financing.</small>
+    </a>
+<a class="hub-link" href="./compare/fieldpulse-vs-jobber/">
+      FieldPulse vs Jobber
+      <small>When growing crews should move up from Jobber to multi-day project management.</small>
+    </a>
+<a class="hub-link" href="./compare/servicetitan-vs-fieldpulse/">
+      ServiceTitan vs FieldPulse
+      <small>Enterprise fleets vs. a modern ServiceTitan alternative at a fraction of the setup fee.</small>
+    </a>
+<a class="hub-link" href="./compare/acculynx-vs-gohighlevel/">
+      AccuLynx vs GoHighLevel
+      <small>Dedicated storm-restoration roofing suite vs. unlimited-user automated lead follow-up.</small>
+    </a>
+<a class="hub-link" href="./compare/workiz-vs-fieldpulse/">
+      Workiz vs FieldPulse
+      <small>Call-first residential dispatch vs. hybrid residential/commercial project management.</small>
+    </a>
+<a class="hub-link" href="./compare/housecall-pro-vs-gohighlevel/">
+      Housecall Pro vs GoHighLevel
+      <small>Traditional dispatch + pricebook vs. automated missed-call text-back &amp; flat pricing.</small>
+    </a>
+<a class="hub-link" href="./compare/servicetitan-vs-workiz/">
+      ServiceTitan vs Workiz
+      <small>Comparing enterprise capacity planning against agile 5-seat dispatch bundles.</small>
+    </a></div>
     </div>
-  </main>
+  </section>
+
+  <section class="block" id="alternatives" style="background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <div class="wrap">
+      <h2>Top Alternatives Guides (8)</h2>
+      <p style="color:var(--muted);margin-top:0;">Outgrowing seat fees or locked into a pricey annual contract? Compare leaner replacements.</p>
+      <div class="grid-3"><a class="hub-link" href="./alternatives/jobber-alternatives/">
+      Jobber Alternatives
+      <small>Cheaper or better-fit replacements for Jobber in 2026.</small>
+    </a>
+<a class="hub-link" href="./alternatives/housecall-pro-alternatives/">
+      Housecall Pro Alternatives
+      <small>Cheaper or better-fit replacements for Housecall Pro in 2026.</small>
+    </a>
+<a class="hub-link" href="./alternatives/gohighlevel-alternatives/">
+      GoHighLevel Alternatives
+      <small>Cheaper or better-fit replacements for GoHighLevel in 2026.</small>
+    </a>
+<a class="hub-link" href="./alternatives/workiz-alternatives/">
+      Workiz Alternatives
+      <small>Cheaper or better-fit replacements for Workiz in 2026.</small>
+    </a>
+<a class="hub-link" href="./alternatives/servicetitan-alternatives/">
+      ServiceTitan Alternatives
+      <small>Cheaper or better-fit replacements for ServiceTitan in 2026.</small>
+    </a>
+<a class="hub-link" href="./alternatives/acculynx-alternatives/">
+      AccuLynx Alternatives
+      <small>Cheaper or better-fit replacements for AccuLynx in 2026.</small>
+    </a>
+<a class="hub-link" href="./alternatives/jobnimbus-alternatives/">
+      JobNimbus Alternatives
+      <small>Cheaper or better-fit replacements for JobNimbus in 2026.</small>
+    </a>
+<a class="hub-link" href="./alternatives/fieldpulse-alternatives/">
+      FieldPulse Alternatives
+      <small>Cheaper or better-fit replacements for FieldPulse in 2026.</small>
+    </a></div>
+    </div>
+  </section>
+
+  <section class="block" id="guides">
+    <div class="wrap">
+      <h2>Best Software by Trade (8)</h2>
+      <p style="color:var(--muted);margin-top:0;">Niche-specific shortlists and must-have buying checklists.</p>
+      <div class="grid-3"><a class="hub-link" href="./best-for/roofing-contractors/">
+      Best Software for Roofing Contractors
+      <small>From storm-restoration insurance claims to fast retail estimates and instant lead follow-up.</small>
+    </a>
+<a class="hub-link" href="./best-for/hvac-contractors/">
+      Best Software for HVAC Contractors
+      <small>Handle peak summer emergency calls, flat-rate repair pricebooks, and annual tune-up memberships.</small>
+    </a>
+<a class="hub-link" href="./best-for/plumbing-businesses/">
+      Best Software for Plumbing Businesses
+      <small>Speed up emergency dispatch, standardize flat-rate pricing, and stop losing calls to voicemail.</small>
+    </a>
+<a class="hub-link" href="./best-for/solo-handymen/">
+      Best Software for Solo Handymen &amp; One-Van Pros
+      <small>Zero bloat, low monthly cost, and instant text-to-pay invoicing straight from your phone.</small>
+    </a>
+<a class="hub-link" href="./best-for/mobile-auto-detailing/">
+      Best CRM &amp; Booking Software for Mobile Auto Detailers
+      <small>Online booking, deposit collection, SMS reminders, and automated ceramic-coating follow-ups.</small>
+    </a>
+<a class="hub-link" href="./best-for/mobile-dog-groomers/">
+      Best Software for Mobile Dog Groomers
+      <small>Route-friendly booking, recurring 6-week schedules, pet notes, and instant text reminders.</small>
+    </a>
+<a class="hub-link" href="./best-for/lawn-care-landscaping/">
+      Best Software for Lawn Care &amp; Landscaping Crews
+      <small>Route optimization, recurring mowing schedules, batch invoicing, and chemical/job tracking.</small>
+    </a>
+<a class="hub-link" href="./best-for/pressure-washing-cleaning/">
+      Best Software for Pressure Washing &amp; Soft-Wash Pros
+      <small>High-converting online quote requests, bundled upsells, and automated review capture.</small>
+    </a></div>
+    </div>
+  </section>
 
   <script>
-    const TOOLS = [{"slug":"jobber","name":"Jobber","tagline":"Clean scheduling, quoting, and client hub for small-to-midsize crews.","bestFor":"Solo to 10-tech home service teams wanting fast onboarding & polished quotes","pricingModel":"Tiered plans (base includes 1–10 users depending on tier)","freeTrial":"14-day free trial","baseMonthly":39,"includedSeats":1,"extraSeatMonthly":29,"minRealisticAt3":119,"minRealisticAt5":199,"minRealisticAt10":299,"minRealisticAt20":589,"rating":4.5,"trades":["roofing","hvac","plumbing","handyman","detailing","grooming","lawn","pressure"],"strengths":["Fastest learning curve","Clean online booking & client portal","Strong follow-up quote reminders"],"weaknesses":["Less specialized for hail/insurance roofing claims","Marketing automation is lighter than GoHighLevel"],"features":{"scheduling":true,"quotes":true,"invoicing":true,"payments":true,"crm":true,"sms":true,"marketing":false,"insuranceClaims":false,"mobileApp":true,"quickbooks":true}},{"slug":"housecall-pro","name":"Housecall Pro","tagline":"All-in-one dispatch, estimates, memberships, and payment suite for trade pros.","bestFor":"Growing HVAC, plumbing, and electrical teams prioritizing memberships & dispatch","pricingModel":"Flat tiers (Basic / Essentials / Max) + add-ons","freeTrial":"14-day free trial","baseMonthly":59,"includedSeats":1,"extraSeatMonthly":39,"minRealisticAt3":169,"minRealisticAt5":189,"minRealisticAt10":329,"minRealisticAt20":649,"rating":4.6,"trades":["hvac","plumbing","roofing","handyman","pressure","detailing"],"strengths":["Built-in service agreements & recurring plans","Strong dispatch board & GPS tracking","Instant consumer financing integrations"],"weaknesses":["Add-on fees (VoIP, pipelines, reporting) can stack up","Not purpose-built for storm roofing supplements"],"features":{"scheduling":true,"quotes":true,"invoicing":true,"payments":true,"crm":true,"sms":true,"marketing":true,"insuranceClaims":false,"mobileApp":true,"quickbooks":true}},{"slug":"gohighlevel","name":"GoHighLevel","tagline":"Lead-gen CRM, missed-call text-back, review funnels, and marketing automation.","bestFor":"Contractors obsessed with speed-to-lead, missed-call SMS, Google reviews & flat pricing","pricingModel":"Flat unlimited-user pricing ($97 Starter / $297 Unlimited)","freeTrial":"14-day free trial","baseMonthly":97,"includedSeats":999,"extraSeatMonthly":0,"minRealisticAt3":97,"minRealisticAt5":97,"minRealisticAt10":97,"minRealisticAt20":297,"rating":4.6,"trades":["roofing","hvac","plumbing","detailing","grooming","lawn","pressure"],"strengths":["Unlimited users—huge savings for larger crews","Best missed-call text-back & Google review automation","Includes landing pages, forms, pipelines & 2-way SMS"],"weaknesses":["Not a native truck-dispatch or job-costing app","Requires initial workflow setup (or template import)"],"features":{"scheduling":true,"quotes":true,"invoicing":true,"payments":true,"crm":true,"sms":true,"marketing":true,"insuranceClaims":false,"mobileApp":true,"quickbooks":true}},{"slug":"workiz","name":"Workiz","tagline":"Phone-first dispatch, masking, and estimating platform for field service teams.","bestFor":"Call-heavy HVAC, locksmith, junk removal, and appliance repair teams","pricingModel":"Tiered base (up to 5 users on Starter) + per-seat overage","freeTrial":"7-day free trial","baseMonthly":198,"includedSeats":5,"extraSeatMonthly":29,"minRealisticAt3":198,"minRealisticAt5":198,"minRealisticAt10":343,"minRealisticAt20":633,"rating":4.4,"trades":["hvac","plumbing","handyman","pressure","lawn"],"strengths":["Built-in VoIP phone system & call tracking","Good price-per-seat for 4–6 tech teams","Simple job scheduling & subcontractor payouts"],"weaknesses":["Higher entry price for solo operators","Less suited for complex multi-phase roofing claims"],"features":{"scheduling":true,"quotes":true,"invoicing":true,"payments":true,"crm":true,"sms":true,"marketing":false,"insuranceClaims":false,"mobileApp":true,"quickbooks":true}},{"slug":"servicetitan","name":"ServiceTitan","tagline":"Enterprise dispatch, call-center booking, and flat-rate pricebook for large shops.","bestFor":"Established 10+ truck HVAC, plumbing, and electrical companies","pricingModel":"Custom per-technician quote (~$245–$500/tech/mo estimate)","freeTrial":"Demo only (annual contract)","baseMonthly":999,"includedSeats":3,"extraSeatMonthly":295,"minRealisticAt3":999,"minRealisticAt5":1589,"minRealisticAt10":2950,"minRealisticAt20":5500,"rating":4.5,"trades":["hvac","plumbing","roofing"],"strengths":["Industry-leading pricebook & sales presentation tools","Deep marketing ROI & call-center attribution","Built to scale past 20–100+ technicians"],"weaknesses":["Expensive annual contracts & onboarding fees","Heavy overkill for solo or 2–5 truck shops"],"features":{"scheduling":true,"quotes":true,"invoicing":true,"payments":true,"crm":true,"sms":true,"marketing":true,"insuranceClaims":true,"mobileApp":true,"quickbooks":true}},{"slug":"acculynx","name":"AccuLynx","tagline":"Purpose-built roofing CRM for storm claims, aerial measurements & material orders.","bestFor":"Mid-size residential roofing companies handling insurance claims","pricingModel":"Custom per-user pricing (~$60–$95/user/mo typical estimate)","freeTrial":"Demo only","baseMonthly":250,"includedSeats":3,"extraSeatMonthly":75,"minRealisticAt3":250,"minRealisticAt5":400,"minRealisticAt10":775,"minRealisticAt20":1450,"rating":4.5,"trades":["roofing"],"strengths":["EagleView & supplier ordering built directly in","Purpose-built insurance claim workflow & supplements","Strong crew scheduling & production tracking"],"weaknesses":["Only fits roofing/exterior trades","Less flexible custom marketing than GoHighLevel"],"features":{"scheduling":true,"quotes":true,"invoicing":true,"payments":true,"crm":true,"sms":true,"marketing":false,"insuranceClaims":true,"mobileApp":true,"quickbooks":true}},{"slug":"jobnimbus","name":"JobNimbus","tagline":"Visual Kanban CRM and project tracking tailored for roofing & exterior pros.","bestFor":"Roofing teams wanting custom workflow boards & EagleView/CompanyCam integrations","pricingModel":"Custom quote (typical team range ~$250–$600/mo)","freeTrial":"Demo / trial options","baseMonthly":200,"includedSeats":3,"extraSeatMonthly":65,"minRealisticAt3":200,"minRealisticAt5":330,"minRealisticAt10":655,"minRealisticAt20":1250,"rating":4.4,"trades":["roofing"],"strengths":["Customizable visual boards match any sales stage","Strong CompanyCam & measurement integrations","Easier to tailor than rigid legacy ERPs"],"weaknesses":["Email/SMS marketing add-ons add cost","Requires setup to make boards clean"],"features":{"scheduling":true,"quotes":true,"invoicing":true,"payments":true,"crm":true,"sms":true,"marketing":false,"insuranceClaims":true,"mobileApp":true,"quickbooks":true}},{"slug":"fieldpulse","name":"FieldPulse","tagline":"Flexible contractor FSM with clean estimating, asset tracking, and custom workflows.","bestFor":"Growing residential & commercial HVAC/plumbing contractors leaving spreadsheets","pricingModel":"Custom quote (~$99/user/mo typical estimate)","freeTrial":"Demo & guided setup","baseMonthly":198,"includedSeats":2,"extraSeatMonthly":89,"minRealisticAt3":287,"minRealisticAt5":465,"minRealisticAt10":890,"minRealisticAt20":1680,"rating":4.6,"trades":["hvac","plumbing","roofing","handyman","lawn"],"strengths":["Strong commercial + residential flexibility","High-touch onboarding and custom forms","Equipment/asset history per customer site"],"weaknesses":["Pricing is higher than entry Jobber/HCP plans","Fewer third-party consumer ad plugins"],"features":{"scheduling":true,"quotes":true,"invoicing":true,"payments":true,"crm":true,"sms":true,"marketing":false,"insuranceClaims":false,"mobileApp":true,"quickbooks":true}}];
-    const LINKS = {"jobber":"https://getjobber.com/pricing/?utm_source=tradesoftwarepicks&utm_medium=comparison","housecall-pro":"https://www.housecallpro.com/pricing/?utm_source=tradesoftwarepicks&utm_medium=comparison","gohighlevel":"https://www.gohighlevel.com/?utm_source=tradesoftwarepicks&utm_medium=comparison","workiz":"https://www.workiz.com/pricing/?utm_source=tradesoftwarepicks&utm_medium=comparison","servicetitan":"https://www.servicetitan.com/request-a-demo?utm_source=tradesoftwarepicks&utm_medium=comparison","acculynx":"https://acculynx.com/demo/?utm_source=tradesoftwarepicks&utm_medium=comparison","jobnimbus":"https://www.jobnimbus.com/pricing/?utm_source=tradesoftwarepicks&utm_medium=comparison","fieldpulse":"https://www.fieldpulse.com/pricing/?utm_source=tradesoftwarepicks&utm_medium=comparison"};
-
+    const TOOLS = [{"slug":"jobber","name":"Jobber","tagline":"Clean scheduling, quoting, and invoicing built for growing residential crews.","badge":"Best Overall Value","rating":4.6,"baseMonthly":39,"includedSeats":1,"extraSeatMonthly":29,"midPlanMonthly":119,"midPlanSeats":5,"midExtraSeat":29,"contract":"Month-to-month (save ~20% annually)","bestFor":"Solo to 15-tech residential service businesses that want fast onboarding.","categories":["lowest_cost","balanced","all_in_one"],"trades":["hvac","plumbing","handyman","detailing","grooming","lawn","pressure_washing","roofing"],"url":"https://getjobber.com/pricing/?utm_source=tradesoftwarepicks&utm_medium=comparison"},{"slug":"housecall-pro","name":"Housecall Pro","tagline":"Dispatching, flat-rate pricebooks, and financing tools tailored for home trades.","badge":"Top HVAC & Plumbing","rating":4.5,"baseMonthly":59,"includedSeats":1,"extraSeatMonthly":35,"midPlanMonthly":149,"midPlanSeats":5,"midExtraSeat":35,"contract":"Month-to-month (annual discount available)","bestFor":"HVAC, plumbing, and electrical teams wanting dispatch boards and consumer financing.","categories":["enterprise","balanced"],"trades":["hvac","plumbing","roofing","lawn","pressure_washing","handyman"],"url":"https://www.housecallpro.com/pricing/?utm_source=tradesoftwarepicks&utm_medium=comparison"},{"slug":"gohighlevel","name":"GoHighLevel","tagline":"All-in-one CRM, missed-call text-back, funnels, and automated lead follow-up.","badge":"Best Marketing & ROI","rating":4.7,"baseMonthly":97,"includedSeats":99,"extraSeatMonthly":0,"midPlanMonthly":97,"midPlanSeats":99,"midExtraSeat":0,"contract":"Month-to-month (14-day free trial)","bestFor":"Teams with 3+ reps losing leads to slow callbacks, or multi-seat offices wanting flat pricing.","categories":["all_in_one","lowest_cost"],"trades":["roofing","hvac","plumbing","detailing","grooming","pressure_washing","lawn","handyman"],"url":"https://www.gohighlevel.com/?utm_source=tradesoftwarepicks&utm_medium=comparison"},{"slug":"workiz","name":"Workiz","tagline":"Phone-first dispatch, masking, and job management built for fast-moving crews.","badge":"Best Call Tracking","rating":4.5,"baseMonthly":225,"includedSeats":5,"extraSeatMonthly":35,"midPlanMonthly":225,"midPlanSeats":5,"midExtraSeat":35,"contract":"Month-to-month or annual","bestFor":"5–20 tech dispatch-heavy teams (HVAC, locksmith, junk removal, plumbing).","categories":["balanced","enterprise"],"trades":["hvac","plumbing","pressure_washing","lawn","roofing","handyman"],"url":"https://www.workiz.com/pricing/?utm_source=tradesoftwarepicks&utm_medium=comparison"},{"slug":"servicetitan","name":"ServiceTitan","tagline":"Enterprise operating system for large residential HVAC, plumbing, and electrical shops.","badge":"Enterprise Standard","rating":4.4,"baseMonthly":250,"includedSeats":1,"extraSeatMonthly":250,"midPlanMonthly":250,"midPlanSeats":1,"midExtraSeat":250,"contract":"Annual contract required","bestFor":"Established fleets with 10+ technicians and dedicated office dispatchers.","categories":["enterprise"],"trades":["hvac","plumbing","roofing"],"url":"https://www.servicetitan.com/request-a-demo?utm_source=tradesoftwarepicks&utm_medium=comparison"},{"slug":"acculynx","name":"AccuLynx","tagline":"Purpose-built roofing CRM for aerial measurements, supplements, and insurance claims.","badge":"Top Roofing Claims","rating":4.6,"baseMonthly":225,"includedSeats":3,"extraSeatMonthly":65,"midPlanMonthly":225,"midPlanSeats":3,"midExtraSeat":65,"contract":"Annual contract typical","bestFor":"Storm-restoration and residential roofing contractors running EagleView + ABC Supply.","categories":["roofing_claims","enterprise"],"trades":["roofing"],"url":"https://acculynx.com/demo/?utm_source=tradesoftwarepicks&utm_medium=comparison"},{"slug":"jobnimbus","name":"JobNimbus","tagline":"Flexible kanban boards and mobile workflows for roofing and exterior contractors.","badge":"Flexible Roofing CRM","rating":4.5,"baseMonthly":150,"includedSeats":3,"extraSeatMonthly":45,"midPlanMonthly":150,"midPlanSeats":3,"midExtraSeat":45,"contract":"Month-to-month or annual","bestFor":"Small-to-midsize roofing, siding, and gutter teams wanting customizable workflows.","categories":["roofing_claims","balanced"],"trades":["roofing","handyman","pressure_washing"],"url":"https://www.jobnimbus.com/pricing/?utm_source=tradesoftwarepicks&utm_medium=comparison"},{"slug":"fieldpulse","name":"FieldPulse","tagline":"All-in-one mid-market field service platform bridging Jobber and ServiceTitan.","badge":"Best Mid-Market Alt","rating":4.5,"baseMonthly":99,"includedSeats":1,"extraSeatMonthly":65,"midPlanMonthly":299,"midPlanSeats":5,"midExtraSeat":65,"contract":"Annual or custom tier","bestFor":"5–25 tech commercial & residential trades outgrowing Jobber without ServiceTitan prices.","categories":["enterprise","balanced"],"trades":["hvac","plumbing","roofing","lawn","handyman"],"url":"https://www.fieldpulse.com/pricing/?utm_source=tradesoftwarepicks&utm_medium=comparison"}];
     function estCost(t, n) {
-      if (n <= 1) return t.baseMonthly;
-      if (n <= 3) return t.minRealisticAt3;
-      if (n <= 5) return t.minRealisticAt5;
-      if (n <= 10) return t.minRealisticAt10;
-      return t.minRealisticAt20;
+      if (t.slug === 'gohighlevel') return t.baseMonthly;
+      if ((t.slug === 'jobber' || t.slug === 'housecall-pro' || t.slug === 'fieldpulse') && n >= 5) {
+        return t.midPlanMonthly + Math.max(0, n - t.midPlanSeats) * t.midExtraSeat;
+      }
+      return t.baseMonthly + Math.max(0, n - t.includedSeats) * t.extraSeatMonthly;
     }
-
+    function scoreTool(t, trade, n, priority) {
+      let s = t.rating * 10;
+      if (t.trades.includes(trade)) s += 18;
+      if (t.categories.includes(priority)) s += 20;
+      const cost = estCost(t, n);
+      if (priority === 'lowest_cost') s += Math.max(0, 35 - cost / 12);
+      if (priority === 'all_in_one' && t.slug === 'gohighlevel') s += 25;
+      if (priority === 'roofing_claims' && (t.slug === 'acculynx' || t.slug === 'jobnimbus')) s += 30;
+      if (priority === 'enterprise' && n >= 10 && t.slug === 'servicetitan') s += 22;
+      if (n <= 2 && t.slug === 'servicetitan') s -= 30;
+      if (n <= 2 && t.slug === 'workiz') s -= 10;
+      if (n >= 5 && t.slug === 'gohighlevel') s += 8;
+      return s;
+    }
     function render() {
-      const trade = document.getElementById('calcTrade').value;
-      const priority = document.getElementById('calcPriority').value;
-      const crew = Number(document.getElementById('calcCrew').value);
-      document.getElementById('crewVal').textContent = crew;
+      const trade = document.getElementById('tradeSel').value;
+      const crew = Number(document.getElementById('crewRange').value);
+      const priority = document.getElementById('prioritySel').value;
+      document.getElementById('crewVal').textContent = String(crew);
+      const ranked = TOOLS.map((t) => ({
+        ...t,
+        cost: estCost(t, crew),
+        score: scoreTool(t, trade, crew, priority),
+      })).sort((a, b) => b.score - a.score || a.cost - b.cost);
 
-      const filtered = TOOLS.filter((t) => t.trades.includes(trade));
-      const ranked = filtered.map((t) => {
-        const cost = estCost(t, crew);
-        let score = 50 - cost / 60;
-        if (priority === 'leads' && t.features.marketing) score += 35;
-        if (priority === 'leads' && t.slug === 'gohighlevel') score += 25;
-        if (priority === 'claims' && t.features.insuranceClaims) score += 45;
-        if (priority === 'scale' && crew >= 8 && (t.slug === 'servicetitan' || t.slug === 'fieldpulse' || t.slug === 'gohighlevel')) score += 30;
-        if (priority === 'value' && cost <= 220) score += 20;
-        return { ...t, cost, score };
-      }).sort((a, b) => b.score - a.score);
-
-      const container = document.getElementById('calcResults');
-      container.innerHTML = ranked.map((t, idx) => {
-        const url = LINKS[t.slug] || '#';
-        return '<div class="result-row' + (idx < 2 ? ' top' : '') + '">' +
+      document.getElementById('topPicks').innerHTML = ranked.slice(0, 2).map((t, i) =>
+        '<div class="pick-card ' + (i === 0 ? 'top' : '') + '">' +
           '<div>' +
-            (idx === 0 ? '<span class="pill">Best Match</span>' : idx === 1 ? '<span class="pill pill-amber">Runner Up</span>' : '') +
-            '<strong style="font-size:17px;">' + t.name + '</strong>' +
-            '<div class="muted">' + t.bestFor + '</div>' +
+            '<span class="badge ' + (i === 0 ? 'green' : 'amber') + '">' + (i === 0 ? '#1 Best Match' : '#2 Runner-Up') + ' • ' + t.badge + '</span>' +
+            '<h3 style="font-size:1.3rem;margin-top:8px;">' + t.name + '</h3>' +
+            '<p style="margin:0;color:#475569;font-size:0.92rem;">' + t.tagline + '</p>' +
+            '<div class="price-big">$' + t.cost.toLocaleString() + '<span style="font-size:0.95rem;font-weight:500;color:#64748b;">/mo est.</span></div>' +
+            '<div class="price-sub">For ' + crew + ' user' + (crew > 1 ? 's' : '') + ' • ' + t.contract + '</div>' +
           '</div>' +
-          '<div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">' +
-            '<div style="text-align:right;"><div class="price-big">~$' + t.cost.toLocaleString() + '/mo</div><div class="muted">' + t.freeTrial + '</div></div>' +
-            '<a class="btn ' + (idx < 2 ? '' : 'btn-outline') + '" href="' + url + '" target="_blank" rel="noopener sponsored">Check Pricing →</a>' +
+          '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
+            '<a class="btn btn-primary" href="' + t.url + '" target="_blank" rel="noopener sponsored">Check Pricing ↗</a>' +
+            '<a class="btn btn-outline" href="./alternatives/' + t.slug + '-alternatives/">Alternatives</a>' +
           '</div>' +
-        '</div>';
-      }).join('');
-    }
+        '</div>'
+      ).join('');
 
-    document.getElementById('calcTrade').addEventListener('change', render);
-    document.getElementById('calcPriority').addEventListener('change', render);
-    document.getElementById('calcCrew').addEventListener('input', render);
+      document.getElementById('allToolsRows').innerHTML = ranked.map((t) =>
+        '<tr>' +
+          '<td><strong>' + t.name + '</strong><br><small style="color:#64748b;">' + t.rating + '★ • ' + t.badge + '</small></td>' +
+          '<td><strong>$' + t.cost.toLocaleString() + '/mo</strong></td>' +
+          '<td>$' + (t.cost * 12).toLocaleString() + '/yr</td>' +
+          '<td style="color:#475569;font-size:0.88rem;">' + t.bestFor + '</td>' +
+          '<td><a class="btn btn-outline" style="padding:6px 12px;font-size:0.84rem;" href="' + t.url + '" target="_blank" rel="noopener sponsored">Visit ↗</a></td>' +
+        '</tr>'
+      ).join('');
+    }
+    ['tradeSel', 'crewRange', 'prioritySel'].forEach((id) => document.getElementById(id).addEventListener('input', render));
     render();
   </script>
-  <footer>
-    <div class="container" style="display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:center;">
-      <div>
-        <strong style="color:#f8fafc;">Trade Software Picks</strong> — Independent pricing comparisons for local contractors.<br />
-        <span>Pricing figures are public estimates / starting tiers and may change; always confirm current rates on vendor sites.</span>
+  
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="sponsor-bar">
+        <div>
+          <strong style="font-size:1.1rem;">Sponsor / Feature Your Tool ($99/mo)</strong>
+          <p>Reach contractors, roofers, HVAC owners, and home-service operators actively comparing software pricing.</p>
+        </div>
+        <a class="btn" style="background:#f59e0b;color:#0f172a;" href="mailto:lukejump12@gmail.com?subject=Feature%20Our%20Software%20on%20Trade%20Software%20Picks%20(%2499%2Fmo)">Claim Featured Slot</a>
       </div>
-      <div>
-        <a href="mailto:lukejump12@gmail.com?subject=Sponsor%20Listing%20Inquiry%20-%20Trade%20Software%20Picks">Sponsor / Feature Your Tool ($99/mo)</a>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <span>© 2026 Trade Software Picks • Independent Contractor Software Benchmarks</span>
+        <span>Contact: <a href="mailto:lukejump12@gmail.com">lukejump12@gmail.com</a> • <a href="https://lukeeroll.github.io/trade-software-picks/sitemap.xml">Sitemap</a></span>
+      </div>
+      <div class="disclosure">
+        Pricing figures are realistic 2026 public/typical SMB estimates meant for budgeting side-by-side seat costs. Confirm final quotes directly on each vendor’s pricing page. Some outbound links may be partner or affiliate links at no extra cost to you.
       </div>
     </div>
   </footer>

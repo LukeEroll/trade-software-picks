@@ -1,305 +1,397 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ServiceTitan vs Jobber (2026 Pricing &amp; Features) — Trade Software Picks</title>
-  <meta name="description" content="Compare ServiceTitan vs Jobber side by side. Interactive crew-size pricing estimator, features table, and verdict for local contractors." />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ServiceTitan vs Jobber (2026): Pricing, Features &amp; Verdict | Trade Software Picks</title>
+  <meta name="description" content="Side-by-side comparison of ServiceTitan vs Jobber. Calculate monthly seat costs for 1–20 techs and see which contractor software fits your crew." />
   <link rel="canonical" href="https://lukeeroll.github.io/trade-software-picks/compare/servicetitan-vs-jobber/" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is ServiceTitan cheaper than Jobber for a 5-person crew?","acceptedAnswer":{"@type":"Answer","text":"For a typical 5-user team, ServiceTitan estimates around $1589/mo while Jobber estimates around $199/mo. Confirm exact tier promotions on each vendor's pricing page."}},{"@type":"Question","name":"Which is better for marketing and automated Google reviews: ServiceTitan or Jobber?","acceptedAnswer":{"@type":"Answer","text":"ServiceTitan has stronger built-in marketing automation than Jobber."}},{"@type":"Question","name":"When should I pick ServiceTitan over Jobber?","acceptedAnswer":{"@type":"Answer","text":"Pick ServiceTitan if you want: industry-leading pricebook & sales presentation tools. Pick Jobber if you prioritize: fastest learning curve."}}]}</script>
+  <meta property="og:title" content="ServiceTitan vs Jobber (2026): Pricing, Features &amp; Verdict | Trade Software Picks" />
+  <meta property="og:description" content="Side-by-side comparison of ServiceTitan vs Jobber. Calculate monthly seat costs for 1–20 techs and see which contractor software fits your crew." />
+  <meta property="og:type" content="website" />
   <style>
-    :root {
-      --bg: #f8fafc;
-      --ink: #0f172a;
-      --muted: #475569;
-      --line: #e2e8f0;
-      --brand: #0284c7;
-      --brand-dark: #0369a1;
-      --navy: #0f172a;
-      --amber: #f59e0b;
-      --green: #059669;
-      --white: #ffffff;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.6;
-    }
-    a { color: var(--brand-dark); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-    header {
-      background: #fff;
-      border-bottom: 1px solid var(--line);
-      position: sticky;
-      top: 0;
-      z-index: 30;
-    }
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      min-height: 64px;
-      flex-wrap: wrap;
-    }
-    .logo { font-weight: 900; font-size: 18px; color: var(--navy); letter-spacing: -0.02em; }
-    .logo span { color: var(--brand); }
-    .nav-links { display: flex; gap: 18px; font-size: 14px; font-weight: 600; flex-wrap: wrap; }
-    .nav-links a { color: var(--muted); }
-    .nav-links a:hover { color: var(--ink); text-decoration: none; }
-    .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
-      color: #fff;
-      padding: 48px 0 54px;
-    }
-    .eyebrow {
-      display: inline-block;
-      background: rgba(245,158,11,0.18);
-      color: #fde68a;
-      border: 1px solid rgba(245,158,11,0.35);
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 14px;
-    }
-    .hero h1 { font-size: clamp(28px, 4.2vw, 42px); line-height: 1.12; letter-spacing: -0.025em; margin-bottom: 12px; }
-    .hero p { color: #cbd5e1; font-size: 17px; max-width: 720px; }
-    main { padding: 36px 0 64px; }
-    .card {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 24px;
-      margin-bottom: 20px;
-      box-shadow: 0 4px 18px rgba(15,23,42,0.03);
-    }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--amber);
-      color: #0f172a;
-      font-weight: 800;
-      font-size: 14px;
-      padding: 10px 18px;
-      border-radius: 9px;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
-    }
-    .btn:hover { background: #fbbf24; text-decoration: none; }
-    .btn-blue { background: var(--brand); color: #fff; }
-    .btn-blue:hover { background: var(--brand-dark); }
-    .btn-outline { background: #fff; color: var(--ink); border: 1.5px solid #cbd5e1; }
-    .btn-outline:hover { background: #f1f5f9; }
-    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14.5px; }
-    th, td { border-bottom: 1px solid var(--line); padding: 11px 12px; text-align: left; vertical-align: top; }
-    th { background: #f1f5f9; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; color: #334155; }
-    .yes { color: var(--green); font-weight: 800; }
-    .no { color: #94a3b8; font-weight: 700; }
-    .pill {
-      display: inline-block;
-      background: #e0f2fe;
-      color: #0369a1;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 2px 9px;
-      border-radius: 999px;
-      margin-right: 6px;
-    }
-    .pill-amber { background: #fef3c7; color: #92400e; }
-    .calc-controls {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 14px;
-      margin-bottom: 18px;
-    }
-    label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--muted); margin-bottom: 5px; }
-    select, input[type="range"] { width: 100%; }
-    select { padding: 9px 11px; border: 1.5px solid #cbd5e1; border-radius: 8px; font-size: 14.5px; background: #fff; }
-    .result-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding: 14px 16px;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      margin-bottom: 10px;
-      background: #f8fafc;
-    }
-    .result-row.top { border-color: #0284c7; background: #f0f9ff; }
-    .price-big { font-size: 22px; font-weight: 900; color: var(--ink); }
-    .muted { color: var(--muted); font-size: 13.5px; }
-    .breadcrumbs { font-size: 13px; color: #94a3b8; margin-bottom: 10px; }
-    .breadcrumbs a { color: #cbd5e1; }
-    .faq-item { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; background: #fff; }
-    .faq-item summary { font-weight: 700; cursor: pointer; }
-    .faq-item p { margin-top: 8px; color: var(--muted); font-size: 14.5px; }
-    .sponsor-box {
-      background: #fffbeb;
-      border: 1.5px dashed #f59e0b;
-      border-radius: 14px;
-      padding: 20px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-top: 26px;
-    }
-    footer {
-      background: #0f172a;
-      color: #94a3b8;
-      padding: 30px 0;
-      font-size: 13px;
-    }
-    footer a { color: #cbd5e1; }
-    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .tag-link {
-      background: #f1f5f9;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 7px 12px;
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--ink);
-    }
-    .tag-link:hover { border-color: var(--brand); text-decoration: none; }
-    .disclaimer { font-size: 12px; color: #64748b; margin-top: 14px; }
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --accent: #f59e0b;
+    --soft: #ecfdf5;
+    --radius: 14px;
+    --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  a { color: var(--primary); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  header.nav {
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand:hover { text-decoration: none; }
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #0f766e, #0284c7);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: 900;
+  }
+  .nav-links { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.92rem; font-weight: 600; }
+  .nav-links a { color: var(--muted); }
+  .nav-links a:hover { color: var(--primary); text-decoration: none; }
+  .hero {
+    background: radial-gradient(circle at top right, #d1fae5 0%, #f0f9ff 40%, #f6f8fb 100%);
+    padding: 52px 0 36px;
+    border-bottom: 1px solid var(--border);
+  }
+  .eyebrow {
+    display: inline-block;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: var(--primary-dark);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+    line-height: 1.15;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+  }
+  .lead { font-size: 1.08rem; color: var(--muted); max-width: 720px; margin: 0 0 22px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+  }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+  .controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+  label.ctrl-label { display: block; font-size: 0.82rem; font-weight: 700; color: var(--muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.03em; }
+  select, input[type="range"] { width: 100%; }
+  select {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    font-size: 0.96rem;
+    color: var(--ink);
+  }
+  .crew-val { font-weight: 800; color: var(--primary-dark); font-size: 1.05rem; }
+  .pick-card {
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .pick-card.top { border-color: var(--primary); background: #f0fdfa; }
+  .badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: #e2e8f0;
+    color: #1e293b;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .badge.green { background: #dcfce7; color: #166534; }
+  .badge.amber { background: #fef3c7; color: #92400e; }
+  .price-big { font-size: 1.85rem; font-weight: 800; color: var(--ink); line-height: 1.1; margin: 8px 0 4px; }
+  .price-sub { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
+  .btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.1s ease, background 0.15s ease;
+  }
+  .btn:hover { text-decoration: none; transform: translateY(-1px); }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: var(--primary-dark); }
+  .btn-outline { background: #fff; color: var(--ink); border: 1px solid #cbd5e1; }
+  .btn-outline:hover { background: #f8fafc; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.94rem; }
+  th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: #f8fafc; font-weight: 700; color: #334155; font-size: 0.84rem; text-transform: uppercase; letter-spacing: 0.03em; }
+  .table-wrap { overflow-x: auto; }
+  section.block { padding: 38px 0; }
+  h2 { font-size: 1.45rem; margin: 0 0 12px; letter-spacing: -0.015em; }
+  h3 { font-size: 1.08rem; margin: 0 0 6px; }
+  .hub-link {
+    display: block;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    color: var(--ink);
+    font-weight: 600;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .hub-link:hover { border-color: var(--primary); box-shadow: 0 6px 18px rgba(15,118,110,0.08); text-decoration: none; }
+  .hub-link small { display: block; color: var(--muted); font-weight: 400; margin-top: 4px; font-size: 0.84rem; }
+  .verdict-box {
+    background: #f0fdfa;
+    border-left: 4px solid var(--primary);
+    padding: 16px 18px;
+    border-radius: 0 12px 12px 0;
+    margin: 18px 0;
+  }
+  .sponsor-bar {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius);
+    padding: 24px 26px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin: 26px 0;
+  }
+  .sponsor-bar p { margin: 4px 0 0; color: #cbd5e1; font-size: 0.94rem; }
+  .breadcrumbs { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
+  .faq-item { border-bottom: 1px solid var(--border); padding: 14px 0; }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-q { font-weight: 700; margin-bottom: 4px; }
+  ul.clean { padding-left: 18px; margin: 8px 0; }
+  ul.clean li { margin-bottom: 6px; }
+  footer.site-footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0 42px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    margin-top: 24px;
+  }
+  .disclosure { background: #f8fafc; border: 1px solid var(--border); padding: 10px 14px; border-radius: 10px; font-size: 0.82rem; color: var(--muted); margin-top: 12px; }
+  @media (max-width: 640px) {
+    .hero { padding: 34px 0 26px; }
+    .card { padding: 18px; }
+  }
   </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is ServiceTitan or Jobber cheaper for a 5-person crew?","acceptedAnswer":{"@type":"Answer","text":"For 5 active users, ServiceTitan runs roughly $1,250/month while Jobber runs roughly $119/month—making Jobber approximately $1,131/month ($13,572/year) less expensive based on typical 2026 pricing tiers."}},{"@type":"Question","name":"Which is better for residential contractors: ServiceTitan or Jobber?","acceptedAnswer":{"@type":"Answer","text":"Pick ServiceTitan if you prioritize: Established fleets with 10+ technicians and dedicated office dispatchers. Pick Jobber if you need: Solo to 15-tech residential service businesses that want fast onboarding."}},{"@type":"Question","name":"Do ServiceTitan and Jobber require long-term annual contracts?","acceptedAnswer":{"@type":"Answer","text":"ServiceTitan is typically annual contract required, while Jobber is month-to-month (save ~20% annually)."}}]}</script>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a href="../../" class="logo">Trade<span>Software</span>Picks</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">TS</span>
+        <span>Trade Software Picks</span>
+      </a>
       <nav class="nav-links">
         <a href="../../#calculator">Cost Calculator</a>
-        <a href="../../#comparisons">Comparisons</a>
-        <a href="../../#alternatives">Alternatives</a>
-        <a href="../../#guides">By Trade</a>
+        <a href="../../#comparisons">Comparisons (15)</a>
+        <a href="../../#alternatives">Alternatives (8)</a>
+        <a href="../../#guides">By Trade (8)</a>
+        <a href="mailto:lukejump12@gmail.com?subject=Sponsor%20Slot%20Inquiry%20-%20Trade%20Software%20Picks">Sponsor ($99/mo)</a>
       </nav>
     </div>
   </header>
   
-  <section class="hero">
-    <div class="container">
-      <div class="breadcrumbs"><a href="../../">Home</a> / Compare / ServiceTitan vs Jobber</div>
-      <h1>ServiceTitan vs Jobber (2026)</h1>
-      <p>Side-by-side pricing calculator, feature breakdown, and straight verdict for home service contractors.</p>
+  <section class="hero" style="padding:34px 0 26px;">
+    <div class="wrap">
+      <div class="breadcrumbs"><a href="../../">Home</a> → Comparisons → ServiceTitan vs Jobber</div>
+      <span class="eyebrow">2026 Head-to-Head Comparison</span>
+      <h1>ServiceTitan vs Jobber: Pricing &amp; Feature Breakdown</h1>
+      <p class="lead">Comparing a $250+/tech enterprise platform against Jobber’s lightweight SMB workflow. Slide your crew size below to compare real monthly software spend before signing up.</p>
     </div>
   </section>
 
-  <main class="container">
-    <section class="card">
-      <h2 style="font-size:20px; margin-bottom:10px;">Crew-Size Monthly Cost Estimator</h2>
-      <label for="crewSlider">Team Size: <strong id="crewLabel">5</strong> users/techs</label>
-      <input id="crewSlider" type="range" min="1" max="20" value="5" style="margin:6px 0 18px;" />
-      <div class="grid-2">
-        <div class="result-row top" style="display:block;">
-          <strong style="font-size:19px;">ServiceTitan</strong>
-          <div class="price-big" id="costA" style="margin:6px 0;">~$1589/mo</div>
-          <p class="muted" style="margin-bottom:12px;">Custom per-technician quote (~$245–$500/tech/mo estimate)</p>
-          <a class="btn" href="https://www.servicetitan.com/request-a-demo?utm_source=tradesoftwarepicks&amp;utm_medium=comparison" target="_blank" rel="noopener sponsored">Try / Price ServiceTitan →</a>
-        </div>
-        <div class="result-row" style="display:block;">
-          <strong style="font-size:19px;">Jobber</strong>
-          <div class="price-big" id="costB" style="margin:6px 0;">~$199/mo</div>
-          <p class="muted" style="margin-bottom:12px;">Tiered plans (base includes 1–10 users depending on tier)</p>
-          <a class="btn btn-blue" href="https://getjobber.com/pricing/?utm_source=tradesoftwarepicks&amp;utm_medium=comparison" target="_blank" rel="noopener sponsored">Try / Price Jobber →</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="card">
-      <h2 style="font-size:20px; margin-bottom:6px;">Side-by-Side Feature Comparison</h2>
-      <table>
-        <thead>
-          <tr><th>Feature</th><th>ServiceTitan</th><th>Jobber</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Scheduling &amp; Dispatch</td><td class="yes">✓ Yes</td><td class="yes">✓ Yes</td></tr>
-          <tr><td>Quotes &amp; Estimates</td><td class="yes">✓ Yes</td><td class="yes">✓ Yes</td></tr>
-          <tr><td>Invoicing &amp; Payments</td><td class="yes">✓ Yes</td><td class="yes">✓ Yes</td></tr>
-          <tr><td>2-Way Client SMS</td><td class="yes">✓ Yes</td><td class="yes">✓ Yes</td></tr>
-          <tr><td>Marketing &amp; Review Funnels</td><td class="yes">✓ Yes</td><td class="no">— Limited</td></tr>
-          <tr><td>Storm / Insurance Claims Workflow</td><td class="yes">✓ Yes</td><td class="no">— Limited</td></tr>
-          <tr><td>QuickBooks Sync</td><td class="yes">✓ Yes</td><td class="yes">✓ Yes</td></tr>
-          <tr><td>iOS / Android Crew App</td><td class="yes">✓ Yes</td><td class="yes">✓ Yes</td></tr>
-          <tr><td>Free Trial / Entry</td><td>Demo only (annual contract)</td><td>14-day free trial</td></tr>
-          <tr><td>Rating</td><td>4.5 / 5</td><td>4.5 / 5</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="grid-2">
+  <section class="block" style="padding-top:26px;">
+    <div class="wrap">
       <div class="card">
-        <h3 style="margin-bottom:8px;">When to pick ServiceTitan</h3>
-        <p class="muted" style="margin-bottom:10px;">Established 10+ truck HVAC, plumbing, and electrical companies</p>
-        <ul style="padding-left:18px; font-size:14.5px; color:#334155;">
-          <li style="margin-bottom:4px;">Industry-leading pricebook &amp; sales presentation tools</li><li style="margin-bottom:4px;">Deep marketing ROI &amp; call-center attribution</li><li style="margin-bottom:4px;">Built to scale past 20–100+ technicians</li>
-        </ul>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
+          <h2 style="margin:0;">Interactive Monthly Cost Comparison</h2>
+          <div style="min-width:240px;">
+            <label class="ctrl-label" for="vsCrew">Crew Size: <span class="crew-val" id="vsCrewVal">5</span> Techs / Users</label>
+            <input type="range" id="vsCrew" min="1" max="20" value="5" />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="pick-card top">
+            <div>
+              <span class="badge green">Enterprise Standard • 4.4★</span>
+              <h3 style="font-size:1.35rem;margin-top:8px;">ServiceTitan</h3>
+              <div class="price-big" id="costA">$1,250<span style="font-size:0.95rem;font-weight:500;color:#64748b;">/mo est.</span></div>
+              <div class="price-sub" id="annualA">$15,000/year • Annual contract required</div>
+              <p style="font-size:0.92rem;color:#334155;">Established fleets with 10+ technicians and dedicated office dispatchers.</p>
+            </div>
+            <a class="btn btn-primary" href="https://www.servicetitan.com/request-a-demo?utm_source=tradesoftwarepicks&amp;utm_medium=comparison" target="_blank" rel="noopener sponsored">Try / Price ServiceTitan ↗</a>
+          </div>
+          <div class="pick-card">
+            <div>
+              <span class="badge amber">Best Overall Value • 4.6★</span>
+              <h3 style="font-size:1.35rem;margin-top:8px;">Jobber</h3>
+              <div class="price-big" id="costB">$119<span style="font-size:0.95rem;font-weight:500;color:#64748b;">/mo est.</span></div>
+              <div class="price-sub" id="annualB">$1,428/year • Month-to-month (save ~20% annually)</div>
+              <p style="font-size:0.92rem;color:#334155;">Solo to 15-tech residential service businesses that want fast onboarding.</p>
+            </div>
+            <a class="btn btn-outline" href="https://getjobber.com/pricing/?utm_source=tradesoftwarepicks&amp;utm_medium=comparison" target="_blank" rel="noopener sponsored">Try / Price Jobber ↗</a>
+          </div>
+        </div>
+        <div class="verdict-box" id="diffNote">
+          <strong>Quick Cost Verdict:</strong> At 5 users, <strong>Jobber</strong> saves roughly <strong>$1,131/mo ($13,572/yr)</strong> over its rival.
+        </div>
       </div>
-      <div class="card">
-        <h3 style="margin-bottom:8px;">When to pick Jobber</h3>
-        <p class="muted" style="margin-bottom:10px;">Solo to 10-tech home service teams wanting fast onboarding &amp; polished quotes</p>
-        <ul style="padding-left:18px; font-size:14.5px; color:#334155;">
-          <li style="margin-bottom:4px;">Fastest learning curve</li><li style="margin-bottom:4px;">Clean online booking &amp; client portal</li><li style="margin-bottom:4px;">Strong follow-up quote reminders</li>
-        </ul>
-      </div>
-    </section>
 
-    <section class="card">
-      <h2 style="font-size:20px; margin-bottom:12px;">FAQs: ServiceTitan vs Jobber</h2>
-      <details class="faq-item" open><summary>Is ServiceTitan cheaper than Jobber for a 5-person crew?</summary><p>For a typical 5-user team, ServiceTitan estimates around $1589/mo while Jobber estimates around $199/mo. Confirm exact tier promotions on each vendor&#39;s pricing page.</p></details>
-      <details class="faq-item"><summary>Which is better for marketing and automated Google reviews: ServiceTitan or Jobber?</summary><p>ServiceTitan has stronger built-in marketing automation than Jobber.</p></details>
-      <details class="faq-item"><summary>When should I pick ServiceTitan over Jobber?</summary><p>Pick ServiceTitan if you want: industry-leading pricebook &amp; sales presentation tools. Pick Jobber if you prioritize: fastest learning curve.</p></details>
-    </section>
-
-    <section class="card">
-      <h3 style="margin-bottom:8px;">Related Comparisons</h3>
-      <div class="tag-list">
-        <a class="tag-link" href="../jobber-vs-housecall-pro/">Jobber vs Housecall Pro</a>
-        <a class="tag-link" href="../servicetitan-vs-housecall-pro/">ServiceTitan vs Housecall Pro</a>
-        <a class="tag-link" href="../jobber-vs-workiz/">Jobber vs Workiz</a>
-        <a class="tag-link" href="../gohighlevel-vs-jobber/">GoHighLevel vs Jobber</a>
-        <a class="tag-link" href="../jobnimbus-vs-jobber/">JobNimbus vs Jobber</a>
-        <a class="tag-link" href="../fieldpulse-vs-jobber/">FieldPulse vs Jobber</a>
-        <a class="tag-link" href="../../alternatives/servicetitan-alternatives/">ServiceTitan Alternatives</a>
-        <a class="tag-link" href="../../alternatives/jobber-alternatives/">Jobber Alternatives</a>
+      <div class="card" style="margin-top:22px;">
+        <h2>Side-by-Side Feature Matrix</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Category</th><th>ServiceTitan</th><th>Jobber</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Scheduling &amp; Dispatch</strong></td><td>Enterprise capacity dispatch</td><td>Excellent</td></tr>
+<tr><td><strong>Quoting &amp; Estimates</strong></td><td>Dynamic multi-option pricebook</td><td>Good-Better-Best quotes</td></tr>
+<tr><td><strong>Invoicing &amp; Payments</strong></td><td>Full accounting + memberships</td><td>Auto + online payments</td></tr>
+<tr><td><strong>CRM &amp; Client Hub</strong></td><td>Deep property &amp; equipment CRM</td><td>Built-in client hub</td></tr>
+<tr><td><strong>Marketing Automation</strong></td><td>Enterprise Marketing Pro</td><td>Email/SMS follow-ups (add-on)</td></tr>
+<tr><td><strong>Insurance Claims</strong></td><td>Moderate via custom forms</td><td>Limited</td></tr>
+<tr><td><strong>Mobile App</strong></td><td>iPad/iPhone field suite</td><td>iOS &amp; Android (4.8★)</td></tr>
+<tr><td><strong>QuickBooks Integration</strong></td><td>QuickBooks &amp; Intacct</td><td>Two-way sync</td></tr>
+<tr><td><strong>Reporting &amp; Analytics</strong></td><td>Executive BI dashboards</td><td>Solid SMB reports</td></tr>
+<tr><td><strong>Call Tracking / VoIP</strong></td><td>Built-in call booking &amp; QA</td><td>Add-on required</td></tr>
+<tr><td><strong>Contract Terms</strong></td><td>Annual contract required</td><td>Month-to-month (save ~20% annually)</td></tr>
+<tr><td><strong>Typical Setup Fee</strong></td><td>$3,000–$10,000+</td><td>$0</td></tr></tbody>
+          </table>
+        </div>
       </div>
-    </section>
-  </main>
+
+      <div class="grid-2" style="margin-top:22px;">
+        <div class="card">
+          <h3>Pick ServiceTitan If…</h3>
+          <ul class="clean"><li>Unmatched depth for dispatching 15–100+ trucks across multiple branches.</li><li>Powerful membership renewals, technician KPI leaderboards, and inventory tracking.</li><li>Deep marketing ROI tracking down to exact booked revenue per CSR.</li></ul>
+          <h3 style="margin-top:14px;color:#b91c1c;">Watch Out For</h3>
+          <ul class="clean"><li>Very expensive (~$250+/tech/month) plus multi-thousand-dollar onboarding fees.</li><li>Locked into annual agreements; overkill for shops under $1.5M annual revenue.</li><li>Requires dedicated admin time to maintain pricebooks and reporting.</li></ul>
+        </div>
+        <div class="card">
+          <h3>Pick Jobber If…</h3>
+          <ul class="clean"><li>Fastest setup for small crews—most teams send quotes on day one.</li><li>Polished client hub lets homeowners approve quotes and pay invoices online.</li><li>Predictable month-to-month pricing with no mandatory long-term lock-in.</li></ul>
+          <h3 style="margin-top:14px;color:#b91c1c;">Watch Out For</h3>
+          <ul class="clean"><li>Extra user seats on higher plans can climb fast above 10 techs.</li><li>Lacks deep insurance-claim workflows needed by storm-restoration roofers.</li><li>Built-in marketing automation is lighter than GoHighLevel.</li></ul>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:22px;">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item"><div class="faq-q">Is ServiceTitan or Jobber cheaper for a 5-person crew?</div><div style="color:#475569;">For 5 active users, ServiceTitan runs roughly $1,250/month while Jobber runs roughly $119/month—making Jobber approximately $1,131/month ($13,572/year) less expensive based on typical 2026 pricing tiers.</div></div><div class="faq-item"><div class="faq-q">Which is better for residential contractors: ServiceTitan or Jobber?</div><div style="color:#475569;">Pick ServiceTitan if you prioritize: Established fleets with 10+ technicians and dedicated office dispatchers. Pick Jobber if you need: Solo to 15-tech residential service businesses that want fast onboarding.</div></div><div class="faq-item"><div class="faq-q">Do ServiceTitan and Jobber require long-term annual contracts?</div><div style="color:#475569;">ServiceTitan is typically annual contract required, while Jobber is month-to-month (save ~20% annually).</div></div>
+      </div>
+
+      <section style="margin-top:28px;">
+        <h2>Related Comparisons</h2>
+        <div class="grid-2">
+          <a class="hub-link" href="../jobber-vs-housecall-pro/">Jobber vs Housecall Pro<small>Two of the most popular field service apps for residential contractors under 20 techs.</small></a>
+<a class="hub-link" href="../servicetitan-vs-housecall-pro/">ServiceTitan vs Housecall Pro<small>Enterprise powerhouse vs. agile dispatch tool—see when upgrading actually pays off.</small></a>
+<a class="hub-link" href="../jobber-vs-workiz/">Jobber vs Workiz<small>Fast quoting &amp; simplicity vs. built-in VoIP call tracking and dispatch automation.</small></a>
+<a class="hub-link" href="../gohighlevel-vs-jobber/">GoHighLevel vs Jobber<small>Unlimited-seat marketing automation CRM vs. dedicated field service scheduling software.</small></a>
+        </div>
+      </section>
+    </div>
+  </section>
 
   <script>
-    const A = {"base":999,"c3":999,"c5":1589,"c10":2950,"c20":5500};
-    const B = {"base":39,"c3":119,"c5":199,"c10":299,"c20":589};
-    function est(o, n) { return n <= 1 ? o.base : n <= 3 ? o.c3 : n <= 5 ? o.c5 : n <= 10 ? o.c10 : o.c20; }
-    const slider = document.getElementById('crewSlider');
-    slider.addEventListener('input', () => {
+    const A = {"slug":"servicetitan","name":"ServiceTitan","baseMonthly":250,"includedSeats":1,"extraSeatMonthly":250,"midPlanMonthly":250,"midPlanSeats":1,"midExtraSeat":250,"contract":"Annual contract required"};
+    const B = {"slug":"jobber","name":"Jobber","baseMonthly":39,"includedSeats":1,"extraSeatMonthly":29,"midPlanMonthly":119,"midPlanSeats":5,"midExtraSeat":29,"contract":"Month-to-month (save ~20% annually)"};
+    function est(t, n) {
+      if (t.slug === 'gohighlevel') return t.baseMonthly;
+      if ((t.slug === 'jobber' || t.slug === 'housecall-pro' || t.slug === 'fieldpulse') && n >= 5) {
+        return t.midPlanMonthly + Math.max(0, n - t.midPlanSeats) * t.midExtraSeat;
+      }
+      return t.baseMonthly + Math.max(0, n - t.includedSeats) * t.extraSeatMonthly;
+    }
+    const slider = document.getElementById('vsCrew');
+    function update() {
       const n = Number(slider.value);
-      document.getElementById('crewLabel').textContent = n;
-      document.getElementById('costA').textContent = '~$' + est(A, n).toLocaleString() + '/mo';
-      document.getElementById('costB').textContent = '~$' + est(B, n).toLocaleString() + '/mo';
-    });
+      const ca = est(A, n);
+      const cb = est(B, n);
+      document.getElementById('vsCrewVal').textContent = String(n);
+      document.getElementById('costA').innerHTML = '$' + ca.toLocaleString() + '<span style="font-size:0.95rem;font-weight:500;color:#64748b;">/mo est.</span>';
+      document.getElementById('annualA').textContent = '$' + (ca * 12).toLocaleString() + '/year • ' + A.contract;
+      document.getElementById('costB').innerHTML = '$' + cb.toLocaleString() + '<span style="font-size:0.95rem;font-weight:500;color:#64748b;">/mo est.</span>';
+      document.getElementById('annualB').textContent = '$' + (cb * 12).toLocaleString() + '/year • ' + B.contract;
+      const diff = Math.abs(ca - cb);
+      const winner = ca === cb ? null : (ca < cb ? A.name : B.name);
+      document.getElementById('diffNote').innerHTML = winner
+        ? '<strong>Quick Cost Verdict:</strong> At ' + n + ' user' + (n > 1 ? 's' : '') + ', <strong>' + winner + '</strong> saves roughly <strong>$' + diff.toLocaleString() + '/mo ($' + (diff * 12).toLocaleString() + '/yr)</strong>.'
+        : '<strong>Quick Cost Verdict:</strong> Both tools estimate to the same monthly cost at ' + n + ' users—decide on workflow fit above.';
+    }
+    slider.addEventListener('input', update);
+    update();
   </script>
-  <footer>
-    <div class="container" style="display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:center;">
-      <div>
-        <strong style="color:#f8fafc;">Trade Software Picks</strong> — Independent pricing comparisons for local contractors.<br />
-        <span>Pricing figures are public estimates / starting tiers and may change; always confirm current rates on vendor sites.</span>
+  
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="sponsor-bar">
+        <div>
+          <strong style="font-size:1.1rem;">Sponsor / Feature Your Tool ($99/mo)</strong>
+          <p>Reach contractors, roofers, HVAC owners, and home-service operators actively comparing software pricing.</p>
+        </div>
+        <a class="btn" style="background:#f59e0b;color:#0f172a;" href="mailto:lukejump12@gmail.com?subject=Feature%20Our%20Software%20on%20Trade%20Software%20Picks%20(%2499%2Fmo)">Claim Featured Slot</a>
       </div>
-      <div>
-        <a href="mailto:lukejump12@gmail.com?subject=Sponsor%20Listing%20Inquiry%20-%20Trade%20Software%20Picks">Sponsor / Feature Your Tool ($99/mo)</a>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <span>© 2026 Trade Software Picks • Independent Contractor Software Benchmarks</span>
+        <span>Contact: <a href="mailto:lukejump12@gmail.com">lukejump12@gmail.com</a> • <a href="https://lukeeroll.github.io/trade-software-picks/sitemap.xml">Sitemap</a></span>
+      </div>
+      <div class="disclosure">
+        Pricing figures are realistic 2026 public/typical SMB estimates meant for budgeting side-by-side seat costs. Confirm final quotes directly on each vendor’s pricing page. Some outbound links may be partner or affiliate links at no extra cost to you.
       </div>
     </div>
   </footer>
